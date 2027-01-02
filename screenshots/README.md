@@ -1,9 +1,31 @@
-# GreenSense Mission 3 Evidence
+# GreenSense Mission 3 – Evidence Screenshots
 
-This folder contains screenshots demonstrating:
+## 1. Normal Dashboard
 
-1. Normal dashboard operation.
-2. Active soil moisture alert.
-3. Cleared soil moisture alert.
+**Screenshot 1**
 
-These screenshots demonstrate live monitoring and alert functionality.
+![Normal Dashboard 1](Screenshot_20270102-155500_Chrome.png)
+
+**Screenshot 2**
+
+![Normal Dashboard 2](Screenshot_20270102-155509_Chrome.png)
+
+## 2. Active Soil Moisture Alert
+
+**Screenshot 3**
+
+![Active Alert 1](Screenshot_20270102-164017_Chrome.png)
+
+**Screenshot 4**
+
+![Active Alert 2](Screenshot_20270102-164039_Chrome.png)
+
+## 3. Cleared Soil Moisture Alert
+
+**Screenshot 5**
+
+![Cleared Alert 1](Screenshot_20270102-160628_Chrome.png)
+
+**Screenshot 6**
+
+![Cleared Alert 2](Screenshot_20270102-160637_Chrome.png)
